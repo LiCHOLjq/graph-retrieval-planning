@@ -1,0 +1,37 @@
+{
+  "source": "snap-stanford/stark official STaRK-Syn query labels and test indices",
+  "revision": "88269e23e90587f99476c5dd74e235a0877e69be",
+  "candidate_populations": {
+    "mag": 700244,
+    "amazon": 957192,
+    "prime": 129375
+  },
+  "candidate_population_source": "https://huggingface.co/datasets/yuyangbai/DKGI-STaRK-Graphs",
+  "candidate_population_note": "eligible target counts, not total heterogeneous graph vertices; assumed consistent with official answer IDs",
+  "files": {
+    "mag_qa.csv": {
+      "url": "https://huggingface.co/datasets/snap-stanford/stark/resolve/88269e23e90587f99476c5dd74e235a0877e69be/qa/mag/stark_qa/stark_qa.csv",
+      "sha256": "2bde0b3f70dcbb25f594eaab70c123e91a505ba60958374669384b018bb4f1c5"
+    },
+    "mag_test.index": {
+      "url": "https://huggingface.co/datasets/snap-stanford/stark/resolve/88269e23e90587f99476c5dd74e235a0877e69be/qa/mag/split/test.index",
+      "sha256": "a82b75974a5726f8b96fffac5eadcdd426df5a2370508e2538b0b19d8ec46e63"
+    },
+    "amazon_qa.csv": {
+      "url": "https://huggingface.co/datasets/snap-stanford/stark/resolve/88269e23e90587f99476c5dd74e235a0877e69be/qa/amazon/stark_qa/stark_qa.csv",
+      "sha256": "de14f8f81ba309348d504a600c81f17519dbc95b6470267bf756f862d9b52e0c"
+    },
+    "amazon_test.index": {
+      "url": "https://huggingface.co/datasets/snap-stanford/stark/resolve/88269e23e90587f99476c5dd74e235a0877e69be/qa/amazon/split/test.index",
+      "sha256": "c85c13938eaaedd6e9b4f2267ffd7ec20fb04ccccb6162d5ce61e80335e19fc2"
+    },
+    "prime_qa.csv": {
+      "url": "https://huggingface.co/datasets/snap-stanford/stark/resolve/88269e23e90587f99476c5dd74e235a0877e69be/qa/prime/stark_qa/stark_qa.csv",
+      "sha256": "a27e5d63da6044e562e33bc94e37f41e076f2cb4142d6adc370a0981c5ee6f16"
+    },
+    "prime_test.index": {
+      "url": "https://huggingface.co/datasets/snap-stanford/stark/resolve/88269e23e90587f99476c5dd74e235a0877e69be/qa/prime/split/test.index",
+      "sha256": "424d99e7d0ec209ad37361da14b63970d6c3bff27369f597cf3aec6cc28dbb76"
+    }
+  }
+}

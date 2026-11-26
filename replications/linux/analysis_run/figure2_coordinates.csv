@@ -1,0 +1,22 @@
+dataset,method,source_csv,source_method,mrr,vector_mrr,delta_mrr_vs_vector,expanded_edges,fixed_rrf_edges,edge_use_percent_of_rrf
+MAG,VectorRAG,table1_main_results.csv,VectorRAG,0.2620,0.2620,0.0000,0.00,11332.78,0.00000000
+MAG,Fixed RRF,table1_main_results.csv,RRFHybrid,0.2264,0.2620,-0.0356,11332.78,11332.78,100.00000000
+MAG,Threshold,table5_finite_plans.csv,Threshold,0.2403,0.2620,-0.0217,2540.50,11332.78,22.41727096
+MAG,GVPlanner,table5_finite_plans.csv,GVPlanner,0.3251,0.2620,0.0631,1816.66,11332.78,16.03013559
+MAG,Budgeted,table5_finite_plans.csv,Budgeted,0.2620,0.2620,0.0000,0.00,11332.78,0.00000000
+MAG,Force G,table5_finite_plans.csv,Force G,0.2157,0.2620,-0.0463,619.66,11332.78,5.46785520
+MAG,Force A,table5_finite_plans.csv,Force A,0.3010,0.2620,0.0390,2437.10,11332.78,21.50487347
+Amazon,VectorRAG,table1_main_results.csv,VectorRAG,0.2463,0.2463,0.0000,0.00,14557.15,0.00000000
+Amazon,Fixed RRF,table1_main_results.csv,RRFHybrid,0.1795,0.2463,-0.0668,14557.15,14557.15,100.00000000
+Amazon,Threshold,table5_finite_plans.csv,Threshold,0.2446,0.2463,-0.0017,179.07,14557.15,1.23011716
+Amazon,GVPlanner,table5_finite_plans.csv,GVPlanner,0.2359,0.2463,-0.0104,2197.99,14557.15,15.09904068
+Amazon,Budgeted,table5_finite_plans.csv,Budgeted,0.2463,0.2463,0.0000,0.00,14557.15,0.00000000
+Amazon,Force G,table5_finite_plans.csv,Force G,0.2429,0.2463,-0.0034,33.56,14557.15,0.23053963
+Amazon,Force A,table5_finite_plans.csv,Force A,0.2263,0.2463,-0.0200,2483.22,14557.15,17.05842146
+Prime,VectorRAG,table1_main_results.csv,VectorRAG,0.0799,0.0799,0.0000,0.00,546.48,0.00000000
+Prime,Fixed RRF,table1_main_results.csv,RRFHybrid,0.0647,0.0799,-0.0152,546.48,546.48,100.00000000
+Prime,Threshold,table5_finite_plans.csv,Threshold,0.0821,0.0799,0.0022,5.30,546.48,0.96984336
+Prime,GVPlanner,table5_finite_plans.csv,GVPlanner,0.0860,0.0799,0.0061,424.95,546.48,77.76130874
+Prime,Budgeted,table5_finite_plans.csv,Budgeted,0.0912,0.0799,0.0113,316.68,546.48,57.94905578
+Prime,Force G,table5_finite_plans.csv,Force G,0.0799,0.0799,0.0000,5.30,546.48,0.96984336
+Prime,Force A,table5_finite_plans.csv,Force A,0.0810,0.0799,0.0011,541.68,546.48,99.12165130

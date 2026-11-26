@@ -1,0 +1,17 @@
+{
+  "analysis_type": "deterministic arithmetic on rounded historical aggregate tables",
+  "new_retrieval_runs": false,
+  "confidence_intervals": null,
+  "input_sha256": {
+    "table1_main_results.csv": "29730a97d83a7077591957667c58f585efb9cfb59ce14670c9da7158b8ab562c",
+    "table2_backbones.csv": "5a7fbce56d6f31386995c641039d6729355e344580dfb5d6422640900d86c982",
+    "table5_finite_plans.csv": "9c1d21a92b687a7ae3d3de2885f130d7c7d1e4b911e10d2b017b6a80e29b88b0"
+  },
+  "output_rows": {
+    "within_domain_contrasts.csv": 9,
+    "latency_edge_contrasts.csv": 12,
+    "plan_frequencies.csv": 15,
+    "backbone_gaps.csv": 9
+  },
+  "all_plan_sums_match_reported_test_counts": true
+}

@@ -1,0 +1,54 @@
+{
+  "analysis": "exact conditional expectation over uniform sampling without replacement",
+  "retrieval_runs": false,
+  "query_averaging": "unweighted over official test queries",
+  "answer_metric": "expected retained relevant-target fraction, equal to cap/N",
+  "oracle": "retains union of all official test answers if it fits; uses test relevance intentionally as a selection-bias diagnostic",
+  "confidence_intervals": "not sampling estimates: probabilities computed analytically conditional on the labels/population",
+  "assumptions": [
+    "N denotes eligible candidate targets",
+    "every listed relevant target belongs to that population",
+    "uniform target subset of exactly cap distinct targets",
+    "query retained iff at least one relevant target survives"
+  ],
+  "domains": {
+    "mag": {
+      "qa_rows": 13323,
+      "test_queries": 2665,
+      "unique_test_ids": 2665,
+      "distinct_test_answer_targets": 7454,
+      "min_answers": 1,
+      "max_answers": 20,
+      "mean_answers": 2.8288930581613507,
+      "candidate_population": 700244,
+      "candidate_id_membership": "not independently checked: candidate-ID inventories not supplied to this script"
+    },
+    "amazon": {
+      "qa_rows": 9100,
+      "test_queries": 1642,
+      "unique_test_ids": 1642,
+      "distinct_test_answer_targets": 8858,
+      "min_answers": 1,
+      "max_answers": 20,
+      "mean_answers": 5.426309378806334,
+      "candidate_population": 957192,
+      "candidate_id_membership": "not independently checked: candidate-ID inventories not supplied to this script"
+    },
+    "prime": {
+      "qa_rows": 11204,
+      "test_queries": 2801,
+      "unique_test_ids": 2801,
+      "distinct_test_answer_targets": 4863,
+      "min_answers": 1,
+      "max_answers": 20,
+      "mean_answers": 2.4669760799714386,
+      "candidate_population": 129375,
+      "candidate_id_membership": "not independently checked: candidate-ID inventories not supplied to this script"
+    }
+  },
+  "all_test_ids_resolved": true,
+  "duplicate_test_ids": false,
+  "small_population_identity_checks_passed": true,
+  "official_probability_integer_combination_checks_passed": true,
+  "source_manifest_sha256": "6bab85590db421c73587d6672c243b1c35c5d025f2b8dff5ba6ae9cfe863d9fb"
+}

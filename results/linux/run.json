@@ -1,0 +1,15 @@
+{
+  "python": "3.11.14",
+  "sqlite": "3.50.4",
+  "numpy": "2.4.0",
+  "scipy": "1.17.1",
+  "cpu": "x86_64",
+  "platform": "Linux-6.17.0-1033-oem-x86_64-with-glibc2.39",
+  "validation": 2241,
+  "fit": 1062,
+  "tune": 1179,
+  "test": 2801,
+  "profile": 280,
+  "price": 0.04,
+  "hardware_timing": "warm, sequential, three passes"
+}

@@ -1,0 +1,16 @@
+dataset,method,mrr,ndcg_at10,expanded_edges,plan_counts
+MAG,Threshold,0.2403,0.2685,2540.50,90V/27R
+MAG,Budgeted,0.2620,0.2869,0.00,117V
+MAG,GVPlanner,0.3251,0.3462,1816.66,30V/87A
+MAG,Force G,0.2157,0.2454,619.66,88V/29G
+MAG,Force A,0.3010,0.3260,2437.10,117A
+Amazon,Threshold,0.2446,0.1586,179.07,147V/2R
+Amazon,Budgeted,0.2463,0.1599,0.00,149V
+Amazon,GVPlanner,0.2359,0.1697,2197.99,17V/132A
+Amazon,Force G,0.2429,0.1557,33.56,147V/2G
+Amazon,Force A,0.2263,0.1627,2483.22,149A
+Prime,Threshold,0.0821,0.0834,5.30,220V/3R
+Prime,Budgeted,0.0912,0.0883,316.68,91V/3R/129A
+Prime,GVPlanner,0.0860,0.0833,424.95,47V/3R/173A
+Prime,Force G,0.0799,0.0806,5.30,220V/3G
+Prime,Force A,0.0810,0.0798,541.68,223A

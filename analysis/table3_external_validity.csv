@@ -1,0 +1,13 @@
+dataset,method,query_retention,answer_retention,mrr,ndcg_at10,expanded_edges
+MAG,Vector,0.041,0.015,0.1615,0.1682,0.00
+MAG,RRF,0.041,0.015,0.1058,0.1335,11957.83
+MAG,Threshold,0.041,0.015,0.1461,0.1565,938.23
+MAG,GVPlanner,0.041,0.015,0.1879,0.1977,2197.31
+Amazon,Vector,0.149,0.010,0.0481,0.0564,0.00
+Amazon,RRF,0.149,0.010,0.0505,0.0548,6481.17
+Amazon,Threshold,0.149,0.010,0.0455,0.0544,1936.58
+Amazon,GVPlanner,0.149,0.010,0.0482,0.0586,1784.17
+Prime,Vector,0.159,0.079,0.0737,0.0783,0.00
+Prime,RRF,0.159,0.079,0.0749,0.0857,464.64
+Prime,Threshold,0.159,0.079,0.0779,0.0809,5.89
+Prime,GVPlanner,0.159,0.079,0.0843,0.0923,338.91

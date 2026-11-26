@@ -1,0 +1,15 @@
+{
+  "python": "3.11.14",
+  "sqlite": "3.45.1",
+  "numpy": "2.4.0",
+  "scipy": "1.17.1",
+  "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "validation": 2241,
+  "fit": 1062,
+  "tune": 1179,
+  "test": 2801,
+  "profile": 280,
+  "price": 0.04,
+  "hardware_timing": "warm, sequential, three passes"
+}

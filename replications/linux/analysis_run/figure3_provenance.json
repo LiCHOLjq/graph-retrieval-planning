@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "full_prime_validation_sweep.csv": "be09faf13da9af9a27f416e2f8a890b42d09f4c507a38e588112b3b1f66b39d9",
+    "full_prime_paired_tests.csv": "be5ad39d4a9e22b6eb84964a27e4e880a383d25473626de71b152c0cbff2cd58",
+    "full_prime_run.json": "63a5dadc298075d7d0c814e399f85ec18ab3f840ca9fe735b7482a60f38397db"
+  },
+  "selected_weight": 0.04,
+  "selection": "maximum supplied validation objective, not selected from test",
+  "confidence_intervals": "95% percentile paired query bootstrap, 10000 replicates",
+  "hypothesis_tests": "two-sided paired sign flip, 10000 replicates, plus-one p, Holm across 12 contrasts",
+  "plotted_contrasts": "four-plan selector minus two-plan selector, all 4 recorded metrics",
+  "transformations": "none; float parsing for plotting only",
+  "experimental_pipeline": "prime_replay.py"
+}

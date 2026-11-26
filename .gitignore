@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+inputs/
+cache/
+replay/
+outputs/
+analysis/official_query_labels/
+figures/
+historical_figure/generated_experiment_figures/
+*.sqlite
+*.db
+.env

@@ -1,0 +1,10 @@
+dataset,method,reference,delta_hit_at10,delta_mrr,delta_ndcg_at10,delta_latency_ms,delta_expanded_edges
+MAG,GVPlanner,VectorRAG,0.0513,0.0631,0.0593,22.16,1816.66
+MAG,GVPlanner,GVPlanner-Threshold,0.0598,0.0848,0.0777,-5.20,-723.84
+MAG,GVPlanner,RRFHybrid,0.0598,0.0987,0.0872,-24.71,-9516.12
+Amazon,GVPlanner,VectorRAG,0.0403,-0.0104,0.0098,60.04,2197.99
+Amazon,GVPlanner,GVPlanner-Threshold,0.0403,-0.0087,0.0111,-3.68,2018.92
+Amazon,GVPlanner,RRFHybrid,0.0604,0.0564,0.0360,-45.21,-12359.16
+Prime,GVPlanner,VectorRAG,0.0135,0.0061,0.0027,23.22,424.95
+Prime,GVPlanner,GVPlanner-Threshold,0.0090,0.0039,-0.0001,-14.60,419.65
+Prime,GVPlanner,RRFHybrid,0.0045,0.0213,0.0185,-15.28,-121.53

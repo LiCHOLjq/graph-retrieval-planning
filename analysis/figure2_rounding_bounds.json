@@ -1,0 +1,12 @@
+{
+  "assumption": "nearest rounding: MRR to 4 decimals; mean edges to 2 decimals",
+  "max_absolute_mrr_delta_rounding_error": 0.0001,
+  "max_edge_use_rounding_error_percentage_points": 0.0018299098769385608,
+  "interpretation": "Display-rounding bounds only; not confidence intervals or uncertainty estimates.",
+  "raw_query_logs_available": false,
+  "comparison": "Seven reported policies; not a validation-weight sweep.",
+  "sources": {
+    "table1_main_results.csv": "29730a97d83a7077591957667c58f585efb9cfb59ce14670c9da7158b8ab562c",
+    "table5_finite_plans.csv": "9c1d21a92b687a7ae3d3de2885f130d7c7d1e4b911e10d2b017b6a80e29b88b0"
+  }
+}
